@@ -19,7 +19,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `route_url`          | string    | not null                       |
+| `run_map`            | string    | not null                       |
+| `name`               | string    | not null                       |
 | `location`           | string    |                                |
 | `distance`           | integer   | not null                       |
 | `duration`           | integer   |                                |
